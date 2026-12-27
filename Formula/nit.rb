@@ -3,19 +3,23 @@
 class Nit < Formula
   desc "Terminal-native AI agent orchestrator with TUI"
   homepage "https://nit.tools"
-  version "0.2.23"
+  version "0.2.24"
   license "MIT"
 
   # Single universal Mach-O covers Apple Silicon and Intel Macs.
   on_macos do
-    url "https://download.nit.tools/v0.2.23/nit-v0.2.23-universal-apple-darwin.tar.gz"
-    sha256 "9afcbcbb8cd04e1e1871bc483f2dc96c4b82a5660798c3b7c6ac137c8cf9d3c0"
+    url "https://download.nit.tools/v0.2.24/nit-v0.2.24-universal-apple-darwin.tar.gz"
+    sha256 "911fcd890c3b7e4c213c306e7db5506d3b8891550d97338bb5c057453f100c8a"
   end
 
   on_linux do
+    on_arm do
+      url "https://download.nit.tools/v0.2.24/nit-v0.2.24-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d0d9919ae9e51503a16e60b9539d0141fb47ec6eba2a5a27283989a49a4952e4"
+    end
     on_intel do
-      url "https://download.nit.tools/v0.2.23/nit-v0.2.23-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "87eba6003a4f852b92b3c6624689ab0c48f6986ed2e81358681dde1241b9feb3"
+      url "https://download.nit.tools/v0.2.24/nit-v0.2.24-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "65bf6038d98597f9ea4228968fadea1e30389b471442c5b74de21ea01c4ef111"
     end
   end
 
