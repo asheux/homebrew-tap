@@ -30,7 +30,7 @@ brew upgrade nit
 
 - macOS arm64 (Apple Silicon)
 - macOS x86_64 (Intel)
-- Linux x86_64 (glibc)
+- Linux x86_64 and ARM64 (glibc 2.36 or newer)
 
 For platforms not covered by Homebrew (e.g. Windows), see the
 [install scripts](https://github.com/asheux/nit#install) on the main repo.
