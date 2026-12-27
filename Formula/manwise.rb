@@ -2,24 +2,24 @@
 class Manwise < Formula
   desc "Find commands and check options against installed manuals"
   homepage "https://manwise.dilate.co.ke"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.1/manwise-macos-arm64", using: :nounzip
-    sha256 "cd4e3e8f0c554fa8cb36545f778fb8b2b3c9d77bbdd76f98d239b8b48bf3c51c"
+    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.2/manwise-macos-arm64", using: :nounzip
+    sha256 "f9343e0bf41dfbda6b580d3f0e19fa3376bc99f4e27359f40ac1d51288c2ec0f"
   end
 
   on_intel do
-    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.1/manwise-macos-x86_64", using: :nounzip
-    sha256 "0907c0bfaa9fecbfd4b48864be9a1714a418024556cbf129434e719cb85e97f9"
+    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.2/manwise-macos-x86_64", using: :nounzip
+    sha256 "0ad9f90d3bce6388a0081247dc15fdfd32ef08fcee858cb5794f612183c710a5"
   end
 
   resource "manual" do
-    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.1/manwise.1", using: :nounzip
-    sha256 "5ba02888dfb4c521282420ef97804eb87dee1041d8639be97353196030ab5c78"
+    url "https://github.com/ArcX-Research/manwise/releases/download/v0.2.2/manwise.1", using: :nounzip
+    sha256 "9a07d3d2069a3035e53d7da187230d3f4c7e8b3084c50657fd0fa26ee2b260ad"
   end
 
   def install
